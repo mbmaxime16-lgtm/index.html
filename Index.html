@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lettre pour Tehanne 💌</title>
+<style>
+    body {
+        font-family: 'Arial', sans-serif;
+        background: #ffe6f0;
+        color: #333;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 20px;
+    }
+    h1 {
+        color: #ff3366;
+        font-size: 2.5em;
+        margin-bottom: 20px;
+    }
+    input {
+        padding: 10px;
+        font-size: 1.2em;
+        border-radius: 10px;
+        border: 2px solid #ff6699;
+        margin-bottom: 10px;
+        width: 200px;
+        text-align: center;
+    }
+    button {
+        padding: 10px 20px;
+        font-size: 1.2em;
+        border-radius: 10px;
+        border: none;
+        background-color: #ff6699;
+        color: white;
+        cursor: pointer;
+    }
+    button:hover {
+        background-color: #ff3366;
+    }
+    #letter {
+        display: none;
+        margin-top: 30px;
+        text-align: center;
+        max-width: 600px;
+        background: #fff0f5;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+</style>
+</head>
+<body>
+
+<h1>💌 Lettre Secrète pour Tehanne</h1>
+<p>Entre le code pour découvrir la lettre :</p>
+<input type="text" id="codeInput" placeholder="Entrez le code">
+<button onclick="checkCode()">Valider</button>
+
+<div id="letter">
+    <h2>Salut Tehanne ! 💖</h2>
+    <p>
+        (Ici tu peux écrire ta lettre d'amour personnelle.)<br>
+        Ce site est juste pour toi ! 😊<br>
+        Tu as trouvé le code et donc le trésor 💌
+    </p>
+</div>
+
+<script>
+function checkCode() {
+    const input = document.getElementById('codeInput').value.trim();
+    const letter = document.getElementById('letter');
+    if(input === "667") {
+        letter.style.display = "block";
+    } else {
+        alert("Code incorrect 😢 Essaie encore !");
+    }
+}
+</script>
+
+</body>
+</html>
